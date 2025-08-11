@@ -1,0 +1,14 @@
+{
+  "hash": "e6d0f3493c5635903ed5f462142a488c",
+  "result": {
+    "markdown": "---\ntitle: \"Filip Smolík\"\ndescription: \"Developmental psycholinguist\"\nabout:\n  template: trestles\n  image: fisPic.jpg\n  image-shape: rectangle\n---\n\n\n\nI am a senior research scientist at the [*Institute of Psychology, Czech Academy of Sciences*](https://psu.cas.cz/en/). I also do some teaching at the [*Faculty of Arts, Charles University*](https://psu.cas.cz/en/) in Prague, \n\nI lead the research group [EeagleLab](https://earlygrammarlab.github.io/), where *Eagle* stands for Early Acquisition of Grammar and Lexicon. I also founded and coordinate [Labels](https://labels.ff.cuni.cz/), the Laboratory of Beahvioral and Linguistic Studies, which is a joint set of lab space, instruments and experts from the Institute of Psychology, Faculty of Arts and other units of Charles University.\n\n\nIn my research, I study how the knowledge of language works in children and adults, and how children learn to talk. I am particularly interested in children's knowledge of grammar, such as how children learn what nouns and verbs are, how these word types fit in the sentences, and how they can be inflected.\n\nIn additon to the basic questions of language and human development, I also participate in creating tools for assessment and evaluation of language and communication skills in children.\n\n\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-stdout}\n```\n[1] 2\n```\n:::\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

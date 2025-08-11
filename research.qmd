@@ -1,0 +1,19 @@
+---
+title: "Research topics and areas"
+---
+
+### Early grammatical categories
+
+When and how children discover that words belong to different categories such as nouns or verbs? When children know that Czech nouns have different genders? Or that different word forms such as *cookie*, *cookies* mark one or multiple items? What cues children use to discover and use these categories?
+
+### Word imageability and word processing
+
+Words differ in how easily they elicit internal sensory images of their referents: when we hear *apple*, most people quickly recall an internal image of how apples look like, how they taste etc. Other common words, such as *business* probably give people much less clear internal images. By asking people how easily they form internal images of different words' referents, we can get ratings of word imageability. Words with high imageability are recognized faster by adults and acquired earlier by children, but they are also used more easily in various grammatical structures, and children seem to use them earlier in inflected forms. We study the effects of imageability and what they tell us about the structure of human knowledge of language.
+
+### Sentence recall: language, memory, and language impairment
+
+In the sentence recall task, people hear sentences and their task is to immediately repeat each sentence. In children, the task is a very sensitive measure of language skills and especially language impairment. So, although this is apparently a memory task, it is closely related to language skills. Explaining the relations between the contributions of language and different aspects of memory skills to the task helps in developing better assessment tools, but it also addresses important fundamental questions about the structure of the human memory and language system.
+
+### Inflected forms of words: storage or construction?
+
+How do people store their knowledge of inflected word forms, such as *chairs*, *mom's* or *walked*? Are these stored as separate words in their own memory "space"? Or are they created from their basic forms (*chair*, *mom*, *walk*) when needed, using linguistic rules? It is likely that both ways are used but we need to know more about what 
